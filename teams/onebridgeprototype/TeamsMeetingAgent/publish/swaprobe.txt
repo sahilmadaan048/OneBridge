@@ -1,0 +1,1 @@
+health=200; translate.html=200; session={"sessionId":"d4d1b031-c93a-423c-82eb-6fc6698b544e","hubUrl":"wss://onebridgebot8670.southeastasia.cloudapp.azure.com/hub","token":"887789207ad70cba199ec1b326195735"}

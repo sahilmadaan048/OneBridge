@@ -1,0 +1,23 @@
+{
+  "etag": "W/\"70a4eb54b02e14b84f7e04b04e11468b6/24/2026 10:13:13 AM\"",
+  "id": "/subscriptions/1a70cd66-d181-442f-9a67-ed845eac163d/resourceGroups/OneBridgeBot/providers/Microsoft.BotService/botServices/onebridge-bot/channels/MsTeamsChannel",
+  "location": "global",
+  "name": "onebridge-bot/MsTeamsChannel",
+  "properties": {
+    "channelName": "MsTeamsChannel",
+    "etag": "W/\"70a4eb54b02e14b84f7e04b04e11468b6/24/2026 10:13:13 AM\"",
+    "location": "global",
+    "properties": {
+      "acceptedTerms": null,
+      "callingWebhook": "https://onebridgebot8670.southeastasia.cloudapp.azure.com/api/calls",
+      "deploymentEnvironment": "CommercialDeployment",
+      "enableCalling": true,
+      "incomingCallRoute": null,
+      "isEnabled": true,
+      "isTeamsIvrEnabled": false
+    },
+    "provisioningState": "Succeeded"
+  },
+  "type": "Microsoft.BotService/botServices/channels",
+  "zones": []
+}

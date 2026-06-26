@@ -1,0 +1,28 @@
+19:12:35 [call] joined meeting (call 21007f80-dc72-4855-881d-7b7ab873b7a7)
+19:12:44 [heard] Speaker: Idiot.
+19:12:52 [heard] Vishnu Vardhan: Speak in Hindi.
+19:12:56 [heard] Yashraj Sakunde: मेरे को बहुत भूख लगी है।
+19:12:57 [xlate] [Yashraj Sakunde] hi->en: I'm very hungry.
+19:13:08 [heard] Yashraj Sakunde: Speak in Marathi malakhu Bhuklagli.
+19:13:11 [heard] Yashraj Sakunde: भूख लग लिया है अनीमियाता जीवन का रहता विचार करता है।
+19:13:12 [xlate] [Yashraj Sakunde] hi->en: Hunger is the thought of a life of immaculatement.
+19:13:31 [heard] Yashraj Sakunde: Do you say hunger is the thought of a life of Immaculate? What the **** man? I said key, I'm hungry and in Marathi I said I'm hungry. I'm thinking of having lunch.
+19:13:41 [heard] Yashraj Sakunde: Say uh, something in Spanish or something. Try once Or will I say something in Spanish?
+19:13:56 [heard] Vishnu Vardhan: How about and what are what are the things? Say something in Hindi, something big. Let's see if it'll understand Hindi. Marathi is complicated.
+19:14:04 [heard] Yashraj Sakunde: मैं सोच रहा हूँ कि कल ऑफिस जल्दी आ जाऊं, क्योंकि बहुत सारे काम्स हैं, बहुत सारे मीटिंग्स हैं तो अभी जल्दी सो जाऊंगा।
+19:14:05 [xlate] [Yashraj Sakunde] hi->en: I am thinking of coming to the office early tomorrow, because there is a lot of work and meetings, so I will go to bed early.
+19:14:38 [heard] Vishnu Vardhan: OK, I'm thinking of coming to the office early tomorrow because there is a lot of work on meetings so I'll go to bed early. And whenever you're speaking in English, it's not translating and I'm able to hear you. Listening mode is not still working. That is still good progress though. Try speaking and can you like use your phone to say something in Japanese say?
+19:14:45 [heard] Yashraj Sakunde: Watashi Ashraf Sakunde. Watashi Ashrad Sakunde.
+19:14:54 [heard] Vishnu Vardhan: Yellow.
+19:15:02 [heard] Yashraj Sakunde: I I'll say something in Spanish.
+19:15:14 [heard] Yashraj Sakunde: Google is das Go. Who is that?
+19:15:42 [heard] Yashraj Sakunde: See. Who is that?
+19:15:54 [heard] Vishnu Vardhan: Yes, say something.
+19:15:55 [heard] Vishnu Vardhan: ¿Cómo estás?
+19:16:06 [heard] Vishnu Vardhan: से हिंदी है क्या से? समथिंग इन हिंदी है?
+19:16:10 [heard] Yashraj Sakunde: माइकल सुबह जल्दी उठ जाऊंगा।
+19:16:11 [xlate] [Yashraj Sakunde] hi->en: Michael, I'll get up early in the morning.
+19:16:25 [heard] Vishnu Vardhan: Uh, it's hard coded from English to Hindi to English only have to change that also. OK. Mm-hmm.
+19:16:31 [heard] Vishnu Vardhan: Turn on end the call. Please call me.
+19:16:33 [heard] Speaker: Sorry.
+

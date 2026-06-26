@@ -1,0 +1,13 @@
+{
+  "name": "onebridge-api",
+  "version": "0.1.0",
+  "description": "Onebridge SWA managed functions",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.5.0",
+    "@azure/identity": "^4.4.1"
+  }
+}

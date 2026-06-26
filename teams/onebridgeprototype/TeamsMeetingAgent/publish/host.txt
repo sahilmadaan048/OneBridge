@@ -1,0 +1,1 @@
+cloudflared=no; devtunnel=no; ngrok=no; swa=[calm-forest-0be32b00f.7.azurestaticapps.net]

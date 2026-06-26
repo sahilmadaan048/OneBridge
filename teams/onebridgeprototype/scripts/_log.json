@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "info: Microsoft.Hosting.Lifetime[14]\n      Now listening on: https://[::]:443\ninfo: Microsoft.Hosting.Lifetime[0]\n      Application started. Press Ctrl+C to shut down.\ninfo: Microsoft.Hosting.Lifetime[0]\n      Hosting environment: Production\ninfo: Microsoft.Hosting.Lifetime[0]\n      Content root path: C:\\OneBridge\\app\\\nfail: TeamsMeetingAgent.Controllers.JoinCallController[0]\n      Failed to join meeting\n      System.ArgumentException: Unrecognized Teams meeting join URL. (Parameter 'joinUrl')\n         at TeamsMeetingAgent.Bot.BotService.ParseJoinUrl(String joinUrl) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\BotService.cs:line 124\n         at TeamsMeetingAgent.Bot.BotService.JoinMeetingAsync(String joinUrl, CancellationToken cancellationToken) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\BotService.cs:line 65\n         at TeamsMeetingAgent.Controllers.JoinCallController.Post(JoinCallRequest request, CancellationToken cancellationToken) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Controllers\\JoinCallController.cs:line 31\nfail: TeamsMeetingAgent.Controllers.JoinCallController[0]\n      Failed to join meeting\n      System.ArgumentException: Unrecognized Teams meeting join URL. (Parameter 'joinUrl')\n         at TeamsMeetingAgent.Bot.BotService.ParseJoinUrl(String joinUrl) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\BotService.cs:line 124\n         at TeamsMeetingAgent.Bot.BotService.JoinMeetingAsync(String joinUrl, CancellationToken cancellationToken) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\BotService.cs:line 65\n         at TeamsMeetingAgent.Controllers.JoinCallController.Post(JoinCallRequest request, CancellationToken cancellationToken) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Controllers\\JoinCallController.cs:line 31\nfail: TeamsMeetingAgent.Controllers.JoinCallController[0]\n      Failed to join meeting\n      System.ArgumentException: Unrecognized Teams meeting join URL. (Parameter 'joinUrl')\n         at TeamsMeetingAgent.Bot.BotService.ParseJoinUrl(String joinUrl) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\BotService.cs:line 124\n         at TeamsMeetingAgent.Bot.BotService.JoinMeetingAsync(String joinUrl, CancellationToken cancellationToken) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\BotService.cs:line 65\n         at TeamsMeetingAgent.Controllers.JoinCallController.Post(JoinCallRequest request, CancellationToken cancellationToken) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Controllers\\JoinCallController.cs:line 31"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

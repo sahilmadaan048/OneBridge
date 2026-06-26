@@ -1,0 +1,1 @@
+name=onebridge-swa; rg=onebridge-rg

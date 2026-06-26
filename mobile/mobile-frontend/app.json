@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "onebridge-mobile",
+    "slug": "onebridge-mobile",
+    "version": "1.0.0",
+    "scheme": "onebridge",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSContactsUsageDescription": "OneBridge uses your contacts so you can quickly start a translated bridge call with the people you know."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": ["android.permission.READ_CONTACTS"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "OneBridge uses your contacts so you can quickly start a translated bridge call with the people you know."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "0.1.6",
+  "id": "0d8481c5-2b5f-4c50-8d68-64d3f3607943",
+  "developer": {
+    "name": "Onebridge Hackathon Team",
+    "websiteUrl": "https://calm-forest-0be32b00f.7.azurestaticapps.net",
+    "privacyUrl": "https://calm-forest-0be32b00f.7.azurestaticapps.net",
+    "termsOfUseUrl": "https://calm-forest-0be32b00f.7.azurestaticapps.net"
+  },
+  "name": {
+    "short": "Onebridge",
+    "full": "Microsoft Onebridge – AI Meeting Assistant"
+  },
+  "description": {
+    "short": "AI meeting assistant for translation, solutions, and notes.",
+    "full": "Onebridge renders inside the Teams meeting side panel to provide live translation, Azure solution suggestions, and auto-generated meeting notes."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#6264A7",
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://calm-forest-0be32b00f.7.azurestaticapps.net/config.html",
+      "canUpdateConfiguration": true,
+      "scopes": ["groupChat", "team"],
+      "context": ["meetingSidePanel", "meetingChatTab"]
+    }
+  ],
+  "staticTabs": [
+    {
+      "entityId": "onebridge-personal",
+      "name": "Onebridge",
+      "contentUrl": "https://calm-forest-0be32b00f.7.azurestaticapps.net/index.html",
+      "websiteUrl": "https://calm-forest-0be32b00f.7.azurestaticapps.net/index.html",
+      "scopes": ["personal"]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "devicePermissions": ["media"],
+  "webApplicationInfo": {
+    "id": "879ffa75-0661-4c39-85d1-582f1091fdc7",
+    "resource": "https://RscBasedStoreApp"
+  },
+  "authorization": {
+    "permissions": {
+      "resourceSpecific": [
+        { "name": "OnlineMeetingParticipant.Read.Chat", "type": "Application" },
+        { "name": "OnlineMeetingParticipant.ToggleIncomingAudio.Chat", "type": "Delegated" }
+      ]
+    }
+  },
+  "validDomains": [
+    "calm-forest-0be32b00f.7.azurestaticapps.net",
+    "onebridgebot8670.southeastasia.cloudapp.azure.com"
+  ]
+}

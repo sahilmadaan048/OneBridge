@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RollForward>Major</RollForward>
+    <RootNamespace>TeamsMeetingAgent</RootNamespace>
+    <AssemblyName>Agent.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Hosting / DI / config (cross-platform) -->
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="8.0.0" />
+
+    <!-- Azure Speech (STT + TTS) -->
+    <PackageReference Include="Microsoft.CognitiveServices.Speech" Version="1.50.0" />
+
+    <!-- Azure OpenAI -->
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.0.0" />
+
+    <!-- Azure AI Search -->
+    <PackageReference Include="Azure.Search.Documents" Version="11.6.0" />
+
+    <!-- Microsoft Graph (M365 data tool). Pinned to 5.38.0 to match the Kiota version
+         that Microsoft.Graph.Communications.* (calling SDK) was compiled against. -->
+    <PackageReference Include="Microsoft.Graph" Version="5.38.0" />
+    <PackageReference Include="Azure.Identity" Version="1.12.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

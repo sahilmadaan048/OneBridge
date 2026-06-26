@@ -1,0 +1,11 @@
+{
+  "location": "global",
+  "properties": {
+    "channelName": "MsTeamsChannel",
+    "properties": {
+      "isEnabled": true,
+      "enableCalling": true,
+      "callingWebHook": "https://onebridgebot8670.southeastasia.cloudapp.azure.com/api/calls"
+    }
+  }
+}

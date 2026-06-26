@@ -1,0 +1,1 @@
+root=200; hub_GET=400; leaveCall_GET=405; joinCall_GET=405

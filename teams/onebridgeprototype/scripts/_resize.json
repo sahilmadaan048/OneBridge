@@ -1,0 +1,63 @@
+{
+  "etag": "\"4\"",
+  "hardwareProfile": {
+    "vmSize": "Standard_D4s_v5"
+  },
+  "id": "/subscriptions/1a70cd66-d181-442f-9a67-ed845eac163d/resourceGroups/OneBridgeBot/providers/Microsoft.Compute/virtualMachines/onebridge-vm",
+  "location": "southeastasia",
+  "name": "onebridge-vm",
+  "networkProfile": {
+    "networkInterfaces": [
+      {
+        "id": "/subscriptions/1a70cd66-d181-442f-9a67-ed845eac163d/resourceGroups/OneBridgeBot/providers/Microsoft.Network/networkInterfaces/onebridge-vmVMNic",
+        "resourceGroup": "OneBridgeBot"
+      }
+    ]
+  },
+  "osProfile": {
+    "adminUsername": "azureadmin",
+    "allowExtensionOperations": true,
+    "computerName": "onebridge-vm",
+    "requireGuestProvisionSignal": true,
+    "secrets": [],
+    "windowsConfiguration": {
+      "enableAutomaticUpdates": true,
+      "enableVMAgentPlatformUpdates": true,
+      "patchSettings": {
+        "assessmentMode": "ImageDefault",
+        "patchMode": "AutomaticByOS"
+      },
+      "provisionVMAgent": true
+    }
+  },
+  "provisioningState": "Succeeded",
+  "resourceGroup": "OneBridgeBot",
+  "storageProfile": {
+    "dataDisks": [],
+    "diskControllerType": "SCSI",
+    "imageReference": {
+      "exactVersion": "20348.5256.260617",
+      "offer": "WindowsServer",
+      "publisher": "MicrosoftWindowsServer",
+      "sku": "2022-datacenter-azure-edition",
+      "version": "latest"
+    },
+    "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "deleteOption": "Detach",
+      "diskSizeGB": 127,
+      "managedDisk": {
+        "id": "/subscriptions/1a70cd66-d181-442f-9a67-ed845eac163d/resourceGroups/OneBridgeBot/providers/Microsoft.Compute/disks/onebridge-vm_OsDisk_1_607ee4da2a234b8b88f32be71c0648d4",
+        "resourceGroup": "OneBridgeBot",
+        "storageAccountType": "Premium_LRS"
+      },
+      "name": "onebridge-vm_OsDisk_1_607ee4da2a234b8b88f32be71c0648d4",
+      "osType": "Windows"
+    }
+  },
+  "tags": {},
+  "timeCreated": "2026-06-24T09:52:06.6868072+00:00",
+  "type": "Microsoft.Compute/virtualMachines",
+  "vmId": "30e09f9a-a44e-4800-aa44-af6ccd08c65b"
+}

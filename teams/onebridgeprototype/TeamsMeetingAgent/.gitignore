@@ -1,0 +1,8 @@
+## .gitignore
+bin/
+obj/
+.vs/
+*.user
+appsettings.*.local.json
+**/secrets.json
+.secrets/

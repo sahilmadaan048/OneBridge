@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "         at Microsoft.Skype.Bots.Media.AudioSourceConsumerWrapper.DeliverBuffer(AudioMediaBuffer mediaBuffer, UInt16 numChannels)\n         at Microsoft.Skype.Bots.Media.AudioMediaSession.DeliverBuffer(AudioMediaBuffer audioMediaBuffer)\n         at Microsoft.Skype.Bots.Media.AudioSocket.Send(AudioMediaBuffer buffer)\n         at TeamsMeetingAgent.Bot.CallHandler.SendAudio(Byte[] pcm) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\CallHandler.cs:line 126\n         at TeamsMeetingAgent.Bot.CallHandler.HandleQuestionAsync(String question) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\CallHandler.cs:line 104\n         at TeamsMeetingAgent.Bot.CallHandler.HandleQuestionAsync(String question) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\CallHandler.cs:line 99\ninfo: TeamsMeetingAgent.Bot.CallHandler[0]\n      Q: what is the capital of France\nfail: TeamsMeetingAgent.Bot.CallHandler[0]\n      Failed to answer question\n      Microsoft.Skype.Bots.Media.SkypeMediaException: The supported buffer sizes for the format Pcm16K are: 10ms 20ms \n         at Microsoft.Skype.Internal.Bots.Media.Helper.ValidateAudioBufferSize(Int64 bufferSize, AudioFormat audioFormat)\n         at Microsoft.Skype.Bots.Media.AudioSourceConsumerWrapper.DeliverBuffer(AudioMediaBuffer mediaBuffer, UInt16 numChannels)\n         at Microsoft.Skype.Bots.Media.AudioMediaSession.DeliverBuffer(AudioMediaBuffer audioMediaBuffer)\n         at Microsoft.Skype.Bots.Media.AudioSocket.Send(AudioMediaBuffer buffer)\n         at TeamsMeetingAgent.Bot.CallHandler.SendAudio(Byte[] pcm) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\CallHandler.cs:line 126\n         at TeamsMeetingAgent.Bot.CallHandler.HandleQuestionAsync(String question) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\CallHandler.cs:line 104\n         at TeamsMeetingAgent.Bot.CallHandler.HandleQuestionAsync(String question) in C:\\Users\\t-vchundu\\hackathon\\onebridgeprototype\\TeamsMeetingAgent\\src\\Agent.Teams\\Bot\\CallHandler.cs:line 99"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

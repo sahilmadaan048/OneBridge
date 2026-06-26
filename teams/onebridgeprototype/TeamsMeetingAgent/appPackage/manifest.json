@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "879ffa75-0661-4c39-85d1-582f1091fdc7",
+  "developer": {
+    "name": "Contoso",
+    "websiteUrl": "https://contoso.com",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "name": {
+    "short": "Meeting Voice Agent",
+    "full": "Teams Meeting Voice Agent"
+  },
+  "description": {
+    "short": "A voice AI that joins meetings and answers questions.",
+    "full": "Joins your Teams meeting, listens to the conversation, and answers your spoken questions using Azure OpenAI, Azure AI Search, the web, and Microsoft 365 data."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "879ffa75-0661-4c39-85d1-582f1091fdc7",
+      "scopes": [ "team", "groupChat" ],
+      "supportsCalling": true,
+      "supportsVideo": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": [ "identity" ],
+  "validDomains": [ "onebridgebot8670.southeastasia.cloudapp.azure.com" ],
+  "webApplicationInfo": {
+    "id": "879ffa75-0661-4c39-85d1-582f1091fdc7",
+    "resource": "https://RscBasedStoreApp"
+  },
+  "authorization": {
+    "permissions": {
+      "resourceSpecific": [
+        { "name": "OnlineMeeting.ReadBasic.Chat", "type": "Application" },
+        { "name": "Calls.AccessMedia.Chat", "type": "Application" },
+        { "name": "Calls.JoinGroupCall.Chat", "type": "Application" }
+      ]
+    }
+  }
+}

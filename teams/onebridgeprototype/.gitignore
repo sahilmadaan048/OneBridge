@@ -1,0 +1,25 @@
+# ---- Node ----
+node_modules/
+**/node_modules/
+npm-debug.log*
+
+# ---- .NET ----
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+.vs/
+
+# ---- Secrets / local config ----
+.env
+**/.env
+appsettings.*.local.json
+**/secrets.json
+
+# ---- Build artifacts ----
+*.zip
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

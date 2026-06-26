@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "SpeechServices",
+    "name": "onebridge-speech",
+    "region": "southeastasia",
+    "rg": "OneBridgeBot"
+  },
+  {
+    "kind": "OpenAI",
+    "name": "onebridgeprototypev1",
+    "region": "eastus",
+    "rg": "rg-chunduvishnu2005-9065"
+  },
+  {
+    "kind": "AIServices",
+    "name": "chunduvishnu2005-4955-resource",
+    "region": "eastus2",
+    "rg": "rg-chunduvishnu2005-9065"
+  },
+  {
+    "kind": "TextTranslation",
+    "name": "onebridge-translator",
+    "region": "eastus2",
+    "rg": "onebridge-rg"
+  },
+  {
+    "kind": "OpenAI",
+    "name": "onebridge-aoai",
+    "region": "eastus2",
+    "rg": "onebridge-rg"
+  }
+]

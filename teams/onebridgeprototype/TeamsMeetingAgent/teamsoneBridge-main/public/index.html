@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microsoft Onebridge</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://res.cdn.office.net/teams-js/2.19.0/js/MicrosoftTeams.min.js"></script>
+  </head>
+  <body>
+    <div class="panel">
+      <header class="header">
+        <div class="brand">
+          <span class="dot"></span>
+          <h1>Microsoft Onebridge</h1>
+        </div>
+        <label class="incognito">
+          <input type="checkbox" id="incognitoToggle" />
+          <span>Incognito</span>
+        </label>
+      </header>
+
+      <p class="subtitle">AI meeting assistant</p>
+
+      <section id="translator" class="translator-panel">
+        <div class="translator-head">🌐 Translator — hear speakers privately in your language</div>
+        <div class="xl-card">
+          <label class="field-label" for="meetingLink">Meeting link</label>
+          <div class="ask-row">
+            <input id="meetingLink" type="text" placeholder="Paste the Teams meeting link…" />
+          </div>
+          <p class="muted" id="meetingHint">We try to detect the current meeting automatically.</p>
+
+          <label class="field-label" for="sourceLang" style="margin-top: 12px">Speaking language (from)</label>
+          <select id="sourceLang" class="xl-select">
+            <option value="">Auto-detect</option>
+            <option value="hi">Hindi</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="zh-Hans">Chinese (Simplified)</option>
+            <option value="ar">Arabic</option>
+            <option value="ja">Japanese</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="en">English</option>
+          </select>
+
+          <label class="field-label" for="targetLang" style="margin-top: 12px">Translate into</label>
+          <select id="targetLang" class="xl-select">
+            <option value="en">English</option>
+            <option value="es">Spanish</option>
+            <option value="hi">Hindi</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="zh-Hans">Chinese (Simplified)</option>
+            <option value="ar">Arabic</option>
+            <option value="ja">Japanese</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+          </select>
+
+          <label class="field-label" style="margin-top: 12px">Translate from</label>
+          <div id="roster" class="roster">
+            <p class="muted">Start the translator to load the participant list.</p>
+          </div>
+
+          <label class="field-label" style="margin-top: 12px">Listening mode</label>
+          <div class="mode-row">
+            <label class="mode-opt">
+              <input type="radio" name="mode" value="overlay" checked />
+              <span><strong>Overlay</strong> — keep the meeting audio, play translation over it</span>
+            </label>
+            <label class="mode-opt">
+              <input type="radio" name="mode" value="private" />
+              <span><strong>Private Interpreter</strong> — mute the meeting, hear only the translation</span>
+            </label>
+          </div>
+
+          <div class="action-row" style="margin-top: 12px">
+            <button id="btnStart">Start translator</button>
+            <button id="btnStop" disabled>Stop</button>
+          </div>
+          <div id="xlStatus" class="status"></div>
+
+          <div class="field-label" style="margin-top: 12px">Live translation &amp; transcript</div>
+          <div id="feed" class="voice-live"></div>
+        </div>
+      </section>
+
+      <p class="field-label">Live meeting context</p>
+      <p class="muted live-hint">Onebridge listens to the meeting and builds context from what others say. Pick an agent below and run it against the live conversation.</p>
+
+      <details id="manualWrap" class="context-wrap">
+        <summary>Advanced — manual input (override)</summary>
+        <label class="field-label" for="speechInput">Manual / simulated speech</label>
+        <textarea
+          id="speechInput"
+          rows="4"
+          placeholder="Optional: paste text to run an agent against instead of the live transcript…"
+        ></textarea>
+      </details>
+
+      <div class="action-row">
+        <select id="actionSelect" aria-label="Choose an action">
+          <option value="suggest">Suggest Azure Solution</option>
+          <!-- <option value="notes">Generate Notes</option> -->
+          <!-- <option value="email">Draft Follow-up Email</option> -->
+          <option value="cost">Estimate Cost</option>
+          <!-- <option value="risk">Flag Risks</option> -->
+          <option value="questions">Suggest Questions</option>
+          <!-- <option value="objection">Handle Objection</option> -->
+        </select>
+        <button id="btnRun">Run</button>
+      </div>
+
+      <div class="ask">
+        <label class="field-label" for="askInput">Ask Onebridge</label>
+        <div class="ask-row">
+          <input id="askInput" type="text" placeholder="Ask anything about the meeting…" />
+          <button id="btnAsk">Ask</button>
+        </div>
+      </div>
+
+      <div class="ask">
+        <label class="field-label" for="askMeetingInput">Ask the meeting (spoken aloud by the bot)</label>
+        <div class="ask-row">
+          <input id="askMeetingInput" type="text" placeholder="Question the bot will answer out loud to everyone…" />
+          <button id="btnAskMeeting">Ask &amp; speak</button>
+        </div>
+        <div id="askMeetingStatus" class="voice-status">Or just say “hey atlas, …” in the meeting. Requires the translator/bot to be running.</div>
+      </div>
+
+      <div id="status" class="status"></div>
+      <div id="output" class="output"></div>
+
+      <details id="contextWrap" class="context-wrap">
+        <summary>Meeting context (<span id="contextCount">0</span>)</summary>
+        <div id="contextLog" class="context-log"></div>
+        <button id="btnClearContext" class="link-btn">Clear context</button>
+      </details>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/microsoft-cognitiveservices-speech-sdk@1.40.0/distrib/browser/microsoft.cognitiveservices.speech.sdk.bundle-min.js"></script>
+    <script src="app.js?v=3"></script>
+    <script src="translator.js?v=3"></script>
+  </body>
+</html>
+

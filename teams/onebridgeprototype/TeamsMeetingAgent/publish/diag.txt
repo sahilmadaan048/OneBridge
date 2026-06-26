@@ -1,0 +1,22 @@
+TRANSLATOR_TEST=[{"detectedLanguage":{"language":"es","score":1.0},"translations":[{"text":"Hello, how are you?","to":"en"}]}]
+
+--- ACTIVITY ---
+18:42:01 [call] joined meeting (call 16008280-8e05-4a76-8e98-c2b99506388b)
+18:42:15 [heard] Yashraj Sakunde: Can you? Can you speak any different language?
+18:42:31 [heard] Yashraj Sakunde: Hello.
+18:42:42 [heard] Yashraj Sakunde: In different language I should speak? Should I speak in Hindi? Hey vandraj up meet say Hindi me bhatkar Satya hai.
+18:42:50 [heard] Yashraj Sakunde: One bridge.
+18:43:02 [heard] Yashraj Sakunde: Anyone bridge gap Hindi?
+18:43:13 [heard] Yashraj Sakunde: Can you hear anything from one bridge? At least I cannot.
+18:43:17 [heard] Yashraj Sakunde: Bro.
+18:43:35 [heard] Yashraj Sakunde: You're not, you're not supposed to uh, listen to it. Uh, I'm trying to see if the translation is working. So speak in Hindi 555465465 Can you hear me?
+18:43:37 [heard] Yashraj Sakunde: Yeah.
+18:44:13 [heard] Yashraj Sakunde: Do I say something? Yeah. Yeah. Why should being quiet? What should I say? In what language? Anything Like it'll translate into English to me. And how do I wake it up? It is waked already in my thing. I already clicked it. Oh.
+18:44:17 [heard] Yashraj Sakunde: Hey, Cortana.
+18:44:24 [heard] Yashraj Sakunde: Kya chala Vishnu kya halchar.
+18:44:38 [heard] Yashraj Sakunde: Is it translating?
+18:44:55 [call] joined meeting (call 0a008380-bfd5-472e-a71b-7fcfee423323)
+18:45:08 [heard] Yashraj Sakunde: Wait one second. One second. Yeah, speak in Hindi. Hi Vishnu. Kya kareyo.
+18:45:39 [heard] Yashraj Sakunde: OK, it's not translating but I like the UI and I'm able to hear something but it's taking my audio also and the listening modes are not working. I'll end the call and I'll check, check with you again. OK, OK.
+18:45:43 [heard] Yashraj Sakunde: Hello.
+

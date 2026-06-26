@@ -1,0 +1,2 @@
+Onebridge backend listening on http://localhost:3999
+  Health: http://localhost:3999/api/health

@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": " A simple Windows ACMEv2 client (WACS)\n Software version 2.2.9.1701 (release, pluggable, standalone, 64-bit)\n Connecting to https://acme-v02.api.letsencrypt.org/...\n Connection OK!\n Scheduled task not configured yet\n Please report issues at https://github.com/win-acme/win-acme\n Running in mode: Unattended\n Source generated using plugin Manual: onebridgebot8670.southeastasia.cloudapp.azure.com\n\nTerms of service: C:\\ProgramData\\win-acme\\acme-v02.api.letsencrypt.org\\LE-SA-v1.7-June-04-2026.pdf\n Plugin Manual generated source onebridgebot8670.southeastasia.cloudapp.azure.com with 1 identifiers\n Plugin Single created 1 order\n [onebridgebot8670.southeastasia.cloudapp.azure.com] Authorizing...\n [onebridgebot8670.southeastasia.cloudapp.azure.com] Authorizing using http-01 validation (SelfHosting)\n [onebridgebot8670.southeastasia.cloudapp.azure.com] Authorization result: valid\n Downloading certificate [Manual] onebridgebot8670.southeastasia.cloudapp.azure.com\n Store with CertificateStore...\n Installing certificate in the certificate store\n Adding certificate [Manual] onebridgebot8670.southeastasia.cloudapp.azure.com @ 2026/6/24 in store My\n Adding certificate CN=YR2, O=Let's Encrypt, C=US in store CA\n Adding certificate CN=Root YR, O=ISRG, C=US in store CA\n Adding renewal for [Manual] onebridgebot8670.southeastasia.cloudapp.azure.com\n Next renewal due after 2026/8/18\n Certificate [Manual] onebridgebot8670.southeastasia.cloudapp.azure.com created\n\nTHUMBPRINT=89D5728C1AC1120373CA8E9C9DF7359B8E755441\nNOTAFTER=2026-09-22T09:09:34.0000000+00:00"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

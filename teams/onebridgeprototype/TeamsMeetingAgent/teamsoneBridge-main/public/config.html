@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Configure Onebridge</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://res.cdn.office.net/teams-js/2.19.0/js/MicrosoftTeams.min.js"></script>
+  </head>
+  <body>
+    <div class="panel">
+      <h1>Add Onebridge</h1>
+      <p class="subtitle">Onebridge will open in the meeting side panel.</p>
+    </div>
+
+    <script>
+      (async function () {
+        await microsoftTeams.app.initialize();
+
+        microsoftTeams.pages.config.registerOnSaveHandler((saveEvent) => {
+          const base = window.location.origin;
+          microsoftTeams.pages.config.setConfig({
+            contentUrl: `${base}/index.html`,
+            websiteUrl: `${base}/index.html`,
+            entityId: "onebridge-sidepanel",
+            suggestedDisplayName: "Onebridge"
+          });
+          saveEvent.notifySuccess();
+        });
+
+        microsoftTeams.pages.config.setValidityState(true);
+      })();
+    </script>
+  </body>
+</html>

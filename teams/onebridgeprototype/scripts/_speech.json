@@ -1,0 +1,472 @@
+{
+  "etag": "\"2b00ffb5-0000-1800-0000-6a3bc4520000\"",
+  "id": "/subscriptions/1a70cd66-d181-442f-9a67-ed845eac163d/resourceGroups/OneBridgeBot/providers/Microsoft.CognitiveServices/accounts/onebridge-speech",
+  "identity": null,
+  "kind": "SpeechServices",
+  "location": "southeastasia",
+  "name": "onebridge-speech",
+  "properties": {
+    "abusePenalty": null,
+    "allowProjectManagement": false,
+    "allowedFqdnList": null,
+    "amlWorkspace": null,
+    "apiProperties": null,
+    "associatedProjects": null,
+    "callRateLimit": {
+      "count": null,
+      "renewalPeriod": null,
+      "rules": [
+        {
+          "count": 50.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "token",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "sts/v1.0/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 200.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.synthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/synthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 200.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.customvoicesynthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/customvoicesynthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 200.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.neuralvoicesynthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/neuralvoicesynthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 10.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.aoaivoicesynthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/aoaivoicesynthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 60.0
+        },
+        {
+          "count": 3.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.aoaihdvoicesynthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/aoaihdvoicesynthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 60.0
+        },
+        {
+          "count": 200.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.customneuralvoicesynthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/customneuralvoicesynthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 200.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.personalvoicesynthesize",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/personalvoicesynthesize"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 2.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.liveavatarconnect",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/liveavatarconnect"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 60.0
+        },
+        {
+          "count": 200.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.livecustomavatarconnect",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/livecustomavatarconnect"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 60.0
+        },
+        {
+          "count": 2.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.batchavatarcreate",
+          "matchPatterns": [
+            {
+              "method": "PUT",
+              "path": "avatar/batchsyntheses/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 60.0
+        },
+        {
+          "count": 100.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.conversationtranscription",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speech/singlechannelaudioconversationtranscription"
+            },
+            {
+              "method": "*",
+              "path": "speech/multichannelaudioconversationtranscribe"
+            },
+            {
+              "method": "*",
+              "path": "speech/videoconversationtranscribe"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 100.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.speechtotext",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speechtotext/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 100.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.batchtexttospeechcreate",
+          "matchPatterns": [
+            {
+              "method": "PUT",
+              "path": "texttospeech/batchsyntheses/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 100.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.texttospeech",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "texttospeech/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 100.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.customvoice",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "customvoice/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 20.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.speakerrecognitionv2",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "speaker/*"
+            },
+            {
+              "method": "*",
+              "path": "speaker-recognition/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 5.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.speakerrecognitionv1",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "spid/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 1.0
+        },
+        {
+          "count": 500.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "container.billing",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "billing/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 100.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "voicelive.realtime",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "voice-live/realtime"
+            },
+            {
+              "method": "*",
+              "path": "voice-agent/realtime"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 60.0
+        },
+        {
+          "count": 10000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.speechtotext.frontend",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "stt/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 10000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.speechtotext.s2s.frontend",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "s2s/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 10000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.speechtotext.sttbase.frontend",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "sttbase/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 10000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.texttospeech.frontend",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "tts/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 10000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "speech.texttospeech.customvoice.frontend",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "voice/*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        },
+        {
+          "count": 10000.0,
+          "dynamicThrottlingEnabled": null,
+          "key": "default",
+          "matchPatterns": [
+            {
+              "method": "*",
+              "path": "*"
+            }
+          ],
+          "minCount": null,
+          "renewalPeriod": 10.0
+        }
+      ]
+    },
+    "capabilities": [
+      {
+        "name": "CommitmentPlan",
+        "value": null
+      },
+      {
+        "name": "VirtualNetworks",
+        "value": null
+      },
+      {
+        "name": "EnabledApimVnet",
+        "value": "true"
+      },
+      {
+        "name": "CustomerManagedKey",
+        "value": null
+      },
+      {
+        "name": "CustomerManagedStorage",
+        "value": null
+      },
+      {
+        "name": "Container",
+        "value": "SpeechServices.CustomSpeechToText,SpeechServices.NeuralTextToSpeechOnPrem,SpeechServices.DPP,SpeechServices.SpeechToText,SpeechServices.BatchSpeechToTextSync,SpeechServices.ctsdiarizer,SpeechServices.diarization"
+      }
+    ],
+    "commitmentPlanAssociations": null,
+    "customSubDomainName": "onebridge-speech",
+    "dateCreated": "2026-06-24T11:49:36.9585836Z",
+    "defaultProject": null,
+    "deletionDate": null,
+    "disableLocalAuth": null,
+    "dynamicThrottlingEnabled": null,
+    "encryption": null,
+    "endpoint": "https://onebridge-speech.cognitiveservices.azure.com/",
+    "endpoints": {
+      "Speech Services Audio Content Creation": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Batch Avatar": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Batch Text to Speech": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Custom Avatar": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Custom Voice": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Custom Voice Trial": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Podcast": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speaker Identification": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speaker Verification": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speech to Text": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speech to Text (Standard)": "https://southeastasia.stt.speech.microsoft.com",
+      "Speech Services Speech to Text 2024-05-15-preview": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speech to Text 2024-11-15": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speech to Text 2025-10-15": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speech to Text v3.2": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Speech to Text v3.2_internal.1": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services TTS Player": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Speech Services Text to Speech (Neural)": "https://southeastasia.tts.speech.microsoft.com",
+      "Token": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Video Translation": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Voice Agent Realtime API": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Voice Live Media Gateway Calls API": "https://onebridge-speech.cognitiveservices.azure.com/",
+      "Voice Live Realtime API": "https://onebridge-speech.cognitiveservices.azure.com/"
+    },
+    "foundryAutoUpgrade": null,
+    "internalId": "01729268d4754affa1fa86345c24ff64",
+    "isMigrated": false,
+    "locations": null,
+    "migrationToken": null,
+    "networkAcls": null,
+    "networkInjections": null,
+    "privateEndpointConnections": [],
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": "Enabled",
+    "quotaLimit": null,
+    "raiMonitorConfig": null,
+    "restore": null,
+    "restrictOutboundNetworkAccess": null,
+    "scheduledPurgeDate": null,
+    "skuChangeInfo": null,
+    "storedCompletionsDisabled": null,
+    "userOwnedStorage": null
+  },
+  "resourceGroup": "OneBridgeBot",
+  "sku": {
+    "capacity": null,
+    "family": null,
+    "name": "S0",
+    "size": null,
+    "tier": null
+  },
+  "systemData": {
+    "createdAt": "2026-06-24T11:49:36.094511+00:00",
+    "createdBy": "chunduvishnu2005@gmail.com",
+    "createdByType": "User",
+    "lastModifiedAt": "2026-06-24T11:49:36.094511+00:00",
+    "lastModifiedBy": "chunduvishnu2005@gmail.com",
+    "lastModifiedByType": "User"
+  },
+  "tags": null,
+  "type": "Microsoft.CognitiveServices/accounts"
+}

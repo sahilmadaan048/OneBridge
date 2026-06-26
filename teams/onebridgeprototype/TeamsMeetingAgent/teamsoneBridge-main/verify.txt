@@ -1,0 +1,1 @@
+incognito-ask: {"answer":"[Onebridge demo] Based on the meeting so far, the client wants a scalable, secure Azure platform. I'd recommend confirming their compliance needs and starting with a small pilot. Ask me anything about the discussion.","stub":true,"original":"hello there"}

@@ -1,0 +1,29 @@
+ZIP_MB=82.4
+APP_PRESENT=True
+CFG_RESTORED=True
+FILES=426
+CONFIG_MERGED=True
+PROC=1
+LISTEN_443=1
+LISTEN_8445=1
+----- app.log tail -----
+info: TeamsMeetingAgent.Controllers.JoinCallController[0]
+      Joined meeting, call id 16008180-e724-49e5-aad1-eb270ac12fdf
+info: TeamsMeetingAgent.Realtime.RealtimeHub[0]
+      Hub connection adf4e1a8003b4f389302be7434836a5d opened (4 total)
+info: TeamsMeetingAgent.Realtime.RealtimeHub[0]
+      Hub connection 3f9ddb8a4b5540e3bac826c71531899c closed (3 remain)
+info: TeamsMeetingAgent.Realtime.RealtimeHub[0]
+      Hub connection 3af3d0b5753a47418f2d4a29107b227d closed (2 remain)
+info: TeamsMeetingAgent.Realtime.RealtimeHub[0]
+      Hub connection adf4e1a8003b4f389302be7434836a5d closed (1 remain)
+info: TeamsMeetingAgent.Realtime.RealtimeHub[0]
+      Hub connection 74a9b98394fb4fe7a01dacda8ddbe322 closed (0 remain)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://[::]:443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\OneBridge\app\

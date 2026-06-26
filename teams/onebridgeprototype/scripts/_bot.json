@@ -1,0 +1,61 @@
+{
+  "etag": "\"09000ff2-0000-1800-0000-6a3bad930000\"",
+  "id": "/subscriptions/1a70cd66-d181-442f-9a67-ed845eac163d/resourceGroups/OneBridgeBot/providers/Microsoft.BotService/botServices/onebridge-bot",
+  "kind": "azurebot",
+  "location": "global",
+  "name": "onebridge-bot",
+  "properties": {
+    "allSettings": null,
+    "appPasswordHint": null,
+    "botDefinition": null,
+    "cmekEncryptionStatus": "Off",
+    "cmekKeyVaultUrl": null,
+    "configuredChannels": [
+      "webchat",
+      "directline"
+    ],
+    "description": null,
+    "developerAppInsightKey": null,
+    "developerAppInsightsApiKey": null,
+    "developerAppInsightsApplicationId": null,
+    "disableLocalAuth": false,
+    "displayName": "onebridge-bot",
+    "enabledChannels": [
+      "webchat",
+      "directline"
+    ],
+    "endpoint": "https://onebridgebot8670.southeastasia.cloudapp.azure.com/api/calls",
+    "endpointVersion": "3.0",
+    "iconUrl": "https://docs.botframework.com/static/devportal/client/images/bot-framework-default.png",
+    "isAzureBotCreatedInMcsByAbs": false,
+    "isCmekEnabled": false,
+    "isDeveloperAppInsightsApiKeySet": false,
+    "isStreamingSupported": false,
+    "luisAppIds": [],
+    "luisKey": null,
+    "manifestUrl": null,
+    "mcsFederatedCredentialSubjectId": null,
+    "migrationToken": null,
+    "msaAppId": "879ffa75-0661-4c39-85d1-582f1091fdc7",
+    "msaAppMsiResourceId": null,
+    "msaAppTenantId": "c1a3ba70-7bdf-4771-ad3f-17f9c282341f",
+    "msaAppType": "SingleTenant",
+    "openWithHint": null,
+    "parameters": null,
+    "privateEndpointConnections": null,
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": "Enabled",
+    "publishingCredentials": null,
+    "schemaTransformationVersion": "1.3",
+    "storageResourceId": null,
+    "tenantId": "1e9c6089-2b9a-418c-b7b6-f92b2cec167d"
+  },
+  "resourceGroup": "OneBridgeBot",
+  "sku": {
+    "name": "F0",
+    "tier": null
+  },
+  "tags": {},
+  "type": "Microsoft.BotService/botServices",
+  "zones": []
+}
